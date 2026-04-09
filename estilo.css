@@ -1,14 +1,94 @@
+/* Estilos Generales [cite: 178] */
 body {
-    background-color: #1a1a2e;
-    color: #00d2ff;
-    text-align: center;
+    margin: 0;
+    padding: 0;
     font-family: Arial, sans-serif;
-    padding: 50px;
+    color: #333;
+    line-height: 1.6;
 }
 
-h1 {
-    border: 2px solid #00d2ff;
-    display: inline-block;
-    padding: 15px;
-    border-radius: 10px;
+/* Navegación sin Flexbox [cite: 129, 185] */
+.cabecera {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #27ae60;
 }
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    display: inline-block; /* Técnica permitida [cite: 159] */
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1a3c34;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #27ae60; /* Efecto hover obligatorio [cite: 184] */
+}
+
+/* Portada con Imagen [cite: 180] */
+.portada {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/lipari.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.boton-accion {
+    display: inline-block;
+    background-color: #27ae60;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Maquetación de Secciones [cite: 124, 161] */
+.seccion-gris {
+    background-color: #f4f4f4;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.bloque-info {
+    display: inline-block;
+    width: 80%;
+    text-align: left;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd; /* [cite: 181] */
+}
+
+/* Galería [cite: 119] */
+.galeria {
+    padding: 40px;
+    text-align: center;
+}
+
+.foto-galeria {
+    width: 300px; /* Ancho fijo para control [cite: 160] */
+    margin: 10px;
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Pie de página [cite: 171] */
+.pie-pagina {
+    background-color: #1a3c34;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}ss
